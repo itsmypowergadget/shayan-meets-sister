@@ -46,7 +46,7 @@
 
 5. Add Environment Variables:
    ```
-   DATABASE_URL=postgresql://postgres.ufcfoqmnptzvuowvkpun:[YOUR-PASSWORD]@aws-1-ap-southeast-1.pooler.supabase.com:6543/postgres
+   DATABASE_URL=postgresql://postgres.ufcfoqmnptzvuowvkpun:YOUR_PASSWORD@aws-1-ap-southeast-1.pooler.supabase.com:6543/postgres
    USE_SUPABASE=true
    CORS_ORIGINS=https://your-netlify-site.netlify.app
    ```
@@ -80,7 +80,7 @@ REACT_APP_BACKEND_URL=https://your-backend.onrender.com
 
 ### Backend (Render/Railway)
 ```
-DATABASE_URL=postgresql://postgres.ufcfoqmnptzvuowvkpun:[YOUR-PASSWORD]@aws-1-ap-southeast-1.pooler.supabase.com:6543/postgres
+DATABASE_URL=postgresql://postgres.ufcfoqmnptzvuowvkpun:YOUR_PASSWORD@aws-1-ap-southeast-1.pooler.supabase.com:6543/postgres
 USE_SUPABASE=true
 CORS_ORIGINS=https://your-site.netlify.app
 ```
