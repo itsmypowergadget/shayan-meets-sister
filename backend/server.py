@@ -90,7 +90,7 @@ async def root():
     return {"message": "Baby Shower API - Welcome!"}
 
 # RSVP Routes
-@api_router.post("/rsvp", response_model=RSVP)
+@api_router.post("/rsvp", response_model=RSVP, status_code=201)
 async def create_rsvp(input: RSVPCreate):
     rsvp_obj = RSVP(**input.model_dump())
     doc = rsvp_obj.model_dump()
