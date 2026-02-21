@@ -7,8 +7,8 @@ const AudioPlayer = () => {
   const [showTooltip, setShowTooltip] = useState(true);
   const audioRef = useRef(null);
 
-  // Using a soft piano lullaby from a free source
-  const audioSrc = "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3";
+  // Soft piano lullaby - free royalty-free music
+  const audioSrc = "https://cdn.pixabay.com/download/audio/2022/01/18/audio_d0c6ff1bab.mp3?filename=beautiful-piano-melody-22618.mp3";
 
   useEffect(() => {
     // Hide tooltip after 5 seconds

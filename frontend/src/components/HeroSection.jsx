@@ -112,8 +112,8 @@ const HeroSection = () => {
           <div className="absolute inset-0 rounded-full bg-gradient-to-br from-blush to-champagne opacity-50"></div>
           <div className="absolute inset-2 rounded-full overflow-hidden border-4 border-white shadow-gold">
             <img 
-              src="https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/cqcuqzgf_IMG_4489.heic"
-              alt="Family Christmas photo - Shayan with pregnant mom"
+              src="https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/9zu8vcik_IMG_8490.jpeg"
+              alt="Shayan is getting promoted to Big Brother"
               className="w-full h-full object-cover"
               data-testid="hero-family-image"
             />

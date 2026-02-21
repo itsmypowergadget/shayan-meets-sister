@@ -109,7 +109,7 @@ const EventDetails = () => {
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 title="Event Location Map"
-                className="grayscale hover:grayscale-0 transition-all duration-500"
+                className="transition-all duration-500"
               />
             </div>
             <p className="text-center text-text-light text-sm mt-4">

@@ -47,8 +47,8 @@ const BigBrother = () => {
               {/* Image container */}
               <div className="relative w-64 h-64 sm:w-72 sm:h-72 rounded-full overflow-hidden border-4 border-white shadow-gold">
                 <img 
-                  src="https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/oe2c91zs_IMG_4221.heic"
-                  alt="Shayan - Big Brother"
+                  src="https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/jbghzgb2_IMG_5140.png"
+                  alt="Jerry and Tuffy - Shayan and Baby S"
                   className="w-full h-full object-cover"
                   data-testid="big-brother-image"
                 />
@@ -100,14 +100,14 @@ const BigBrother = () => {
               <div className="flex items-center gap-4 pt-4 border-t border-gold/20">
                 <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-gold/30">
                   <img 
-                    src="https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/t7y30t7q_IMG_2786.heic"
+                    src="https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/n456ynug_IMG_5137.png"
                     alt="Shayan"
                     className="w-full h-full object-cover"
                   />
                 </div>
                 <div>
-                  <p className="font-serif text-lg text-text-heading">Shayan</p>
-                  <p className="font-accent text-sm text-gold uppercase tracking-wider">Big Brother</p>
+                  <p className="font-serif text-lg text-text-heading">Shayan (Jerry)</p>
+                  <p className="font-accent text-sm text-gold uppercase tracking-wider">Big Brother to Tuffy</p>
                 </div>
               </div>
             </div>

@@ -8,7 +8,7 @@ const timelineData = [
     title: "Shayan's Arrival",
     date: "2022",
     description: "Our beautiful journey as parents began when Shayan came into our lives.",
-    image: "https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/hwj6wqzk_IMG_3020.heic"
+    image: "https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/n456ynug_IMG_5137.png"
   },
   {
     id: 2,
@@ -16,7 +16,7 @@ const timelineData = [
     title: "Our Beautiful Journey as Three",
     date: "2022 - 2025",
     description: "Adventures, laughter, and countless memories as a family of three.",
-    image: "https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/dv0dnbwc_IMG_4848.heic"
+    image: "https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/u58coolc_IMG_5136.png"
   },
   {
     id: 3,
@@ -24,7 +24,7 @@ const timelineData = [
     title: "The Surprise News",
     date: "Christmas 2025",
     description: "A magical Christmas gift — news that our family is about to grow!",
-    image: "https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/cqcuqzgf_IMG_4489.heic"
+    image: "https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/9zu8vcik_IMG_8490.jpeg"
   },
   {
     id: 4,
@@ -32,7 +32,7 @@ const timelineData = [
     title: "Baby Girl on the Way",
     date: "2026",
     description: "A little princess is joining us. Shayan can't wait to be a big brother!",
-    image: "https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/t7y30t7q_IMG_2786.heic"
+    image: "https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/4labbv22_IMG_5139.png"
   }
 ];
 
