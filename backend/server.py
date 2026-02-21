@@ -103,7 +103,7 @@ async def get_rsvps():
     return rsvps
 
 # Wishes Routes
-@api_router.post("/wishes", response_model=Wish)
+@api_router.post("/wishes", response_model=Wish, status_code=201)
 async def create_wish(input: WishCreate):
     wish_obj = Wish(**input.model_dump())
     doc = wish_obj.model_dump()
