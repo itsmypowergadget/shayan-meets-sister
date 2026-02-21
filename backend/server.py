@@ -129,7 +129,7 @@ async def get_blessings():
     return blessings
 
 # Future Messages Routes
-@api_router.post("/future-messages", response_model=FutureMessage)
+@api_router.post("/future-messages", response_model=FutureMessage, status_code=201)
 async def create_future_message(input: FutureMessageCreate):
     message_obj = FutureMessage(**input.model_dump())
     doc = message_obj.model_dump()
