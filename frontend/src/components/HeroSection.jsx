@@ -5,8 +5,8 @@ import { ChevronDown, Heart } from 'lucide-react';
 const HeroSection = () => {
   const [countdown, setCountdown] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
   
-  // Event date: March 28, 2026
-  const eventDate = new Date('2026-03-28T14:00:00');
+  // Event date: March 28, 2026 at 9 AM
+  const eventDate = new Date('2026-03-28T09:00:00');
 
   useEffect(() => {
     const updateCountdown = () => {
