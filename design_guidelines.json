@@ -1,0 +1,172 @@
+{
+  "identity": {
+    "persona": "E1",
+    "tone": "Emotional, Classy, Warm, Meaningful, Premium, Minimal",
+    "theme": "light",
+    "design_principles": [
+      "Fusion over Imitation: Mix Botanical Illustration + Luxury Editorial + Digital Storytelling",
+      "Emotion First: Every animation and color must evoke warmth and anticipation",
+      "Content is King: The narrative 'Shayan becoming a Big Brother' drives the layout",
+      "Negative Space: Luxurious padding to let emotions breathe",
+      "Contrast: Soft backgrounds vs. Sharp elegant typography"
+    ]
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Playfair Display, serif",
+      "weight": "700",
+      "style": "Italic for emphasis",
+      "usage": "Hero titles, Section headers, 'Big Brother' announcements"
+    },
+    "body": {
+      "font_family": "Lato, sans-serif",
+      "weight": "400",
+      "usage": "Paragraphs, Timeline details, Form labels"
+    },
+    "accents": {
+      "font_family": "Montserrat, sans-serif",
+      "weight": "500",
+      "tracking": "widest",
+      "usage": "Overlines, Navigation, Date display, Button text"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "cream": "#fffaf5",
+        "blush_pink": "#f8d7da",
+        "soft_white": "#ffffff"
+      },
+      "secondary": {
+        "muted_gold": "#d4af37",
+        "champagne": "#f7e7ce"
+      },
+      "text": {
+        "primary": "#4a4a4a",
+        "heading": "#5d4037",
+        "light": "#8d6e63"
+      },
+      "status": {
+        "success": "#a5d6a7",
+        "error": "#ef9a9a"
+      }
+    },
+    "usage_rules": {
+      "background": "Use Cream (#fffaf5) as the main canvas. Use Blush Pink (#f8d7da) for soft highlights or alternate sections.",
+      "text": "Never use pure black. Use Deep Rose Brown (#5d4037) for headings and Dark Warm Grey (#4a4a4a) for body.",
+      "accents": "Use Muted Gold (#d4af37) sparingly for borders, icons, and button outlines. Do not overuse.",
+      "gradients": "Avoid harsh gradients. Use subtle linear gradients from Cream to Blush for section transitions."
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "enabled": true,
+      "style": "backdrop-blur-md bg-white/70 border border-white/40 shadow-sm",
+      "usage": "Event Detail Cards, RSVP Form container, Sticky Nav"
+    },
+    "textures": {
+      "enabled": true,
+      "type": "Subtle Grain or Paper Texture",
+      "opacity": "0.05",
+      "blend_mode": "multiply"
+    },
+    "shadows": {
+      "soft": "0 10px 40px -10px rgba(212, 175, 55, 0.15)",
+      "card": "0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03)"
+    },
+    "borders": {
+      "radius": "rounded-2xl",
+      "width": "border-1",
+      "color": "border-[#d4af37]/20"
+    }
+  },
+  "layout_strategies": {
+    "spacing": "Generous. Use p-12 to p-24 for section padding.",
+    "grid": "Bento Grid for 'Big Brother' gallery. Asymmetric layouts for 'Our Story'.",
+    "mobile": "Stack all columns. Ensure tap targets are 44px+. Images max-h-[60vh].",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#d4af37] text-white hover:bg-[#c5a028] rounded-full px-8 py-3 transition-all duration-300 shadow-lg hover:shadow-[#d4af37]/30",
+      "secondary": "border border-[#d4af37] text-[#5d4037] hover:bg-[#fffaf5] rounded-full px-8 py-3 transition-all",
+      "ghost": "text-[#5d4037] hover:text-[#d4af37] transition-colors"
+    },
+    "cards": {
+      "style": "bg-white/80 backdrop-blur-sm border border-[#d4af37]/20 rounded-2xl p-8 shadow-soft hover:shadow-lg transition-shadow duration-300"
+    },
+    "inputs": {
+      "style": "bg-white/50 border border-[#d4af37]/30 focus:border-[#d4af37] focus:ring-1 focus:ring-[#d4af37] rounded-lg px-4 py-3 outline-none transition-all placeholder:text-gray-400 text-[#4a4a4a]"
+    },
+    "timeline": {
+      "style": "Vertical line with custom Gold distinct markers (e.g., heart or star icons). Content alternates left/right on desktop, right-only on mobile."
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "entrance": {
+      "type": "fade-in-up",
+      "duration": 0.8,
+      "stagger": 0.2
+    },
+    "scroll": {
+      "type": "parallax",
+      "strength": "low"
+    },
+    "interactive": {
+      "hover": "scale-[1.02] active:scale-[0.98]",
+      "tap": "scale-[0.95]"
+    },
+    "special_effects": {
+      "floating": "Gentle bobbing animation for decorative elements (clouds, stars, flowers)",
+      "confetti": "Trigger on RSVP submission or 'Wishes' submission"
+    }
+  },
+  "images": {
+    "hero": {
+      "url": "https://images.pexels.com/photos/15668368/pexels-photo-15668368.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Pregnant mother holding baby shoes outdoors",
+      "overlay": "bg-gradient-to-b from-transparent via-transparent to-[#fffaf5]"
+    },
+    "big_brother": {
+      "url": "https://images.pexels.com/photos/3617850/pexels-photo-3617850.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Big brother looking at newborn baby",
+      "shape": "Circular or Organic Blob Mask"
+    },
+    "background_texture": {
+      "url": "https://images.unsplash.com/photo-1695131021220-2f3514baaf9e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwyfHxzb2Z0JTIwcGluayUyMHdhdGVyY29sb3IlMjBmbG9yYWwlMjBib3JkZXIlMjBjcmVhbSUyMHBhcGVyJTIwdGV4dHVyZSUyMGdvbGQlMjBkdXN0JTIwb3ZlcmxheXxlbnwwfHx8fDE3NzE2NTQyODJ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Soft pink paper texture",
+      "usage": "Section backgrounds with low opacity"
+    },
+    "placeholder_family": {
+      "url": "https://images.unsplash.com/photo-1717180671649-ee8e135b7063?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwyfHxzb2Z0JTIwZWxlZ2FudCUyMHByZWduYW50JTIwbW90aGVyJTIwc2lsaG91ZXR0ZSUyMHN1bnNldCUyMGJhYnklMjBzaG9lcyUyMGdvbGQlMjBhY2NlbnRzJTIwZmFtaWx5JTIwaG9sZGluZyUyMGhhbmRzJTIwc3Vuc2V0fGVufDB8fHx8MTc3MTY1NDI3OXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Family silhouette at sunset"
+    }
+  },
+  "tech_stack": {
+    "framework": "React (Create React App)",
+    "styling": "Tailwind CSS",
+    "components": "Shadcn UI (customized)",
+    "icons": "Lucide React",
+    "animation": "Framer Motion",
+    "forms": "React Hook Form + Zod",
+    "notifications": "Sonner"
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALLATION: Run 'yarn add framer-motion lucide-react clsx tailwind-merge cva sonner react-hook-form zod @hookform/resolvers react-confetti react-use-measure'.",
+    "2. SETUP: Configure Tailwind theme to include 'cream', 'blush', 'gold' colors.",
+    "3. FONTS: Import 'Playfair Display', 'Lato', 'Montserrat' from Google Fonts in index.css.",
+    "4. COMPONENTS: Create reusable 'Section' wrapper with consistent padding and motion.",
+    "5. TIMELINE: Build a custom Vertical Timeline component. Do not use a library if it looks generic. Use Tailwind borders and absolute positioning.",
+    "6. MUSIC: Add a 'AudioPlayer' component with a subtle floating button in the bottom right corner.",
+    "7. RSVP: Ensure the form connects to the backend API (mocked or real).",
+    "8. RESPONSIVE: Test everything on mobile view first. Stack columns, reduce padding.",
+    "9. TESTID: Add 'data-testid' to all interactive elements."
+  ],
+  "universal_guidelines": [
+    "Avoid 'AI Slop': No generic centered layouts without purpose.",
+    "Micro-interactions: Buttons should scale on click. Inputs should glow on focus.",
+    "Accessibility: Ensure text contrast on Blush/Gold backgrounds meets WCAG AA.",
+    "Error Handling: Show elegant error toasts if RSVP fails."
+  ]
+}
