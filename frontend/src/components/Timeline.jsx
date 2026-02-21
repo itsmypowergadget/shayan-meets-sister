@@ -24,7 +24,7 @@ const timelineData = [
     title: "The Surprise News",
     date: "Christmas 2025",
     description: "A magical Christmas gift — news that our family is about to grow!",
-    image: "https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/9zu8vcik_IMG_8490.jpeg"
+    image: "https://customer-assets.emergentagent.com/job_shayan-meets-sister/artifacts/1qq0zx4y_IMG_4489.heic"
   },
   {
     id: 4,
@@ -114,10 +114,10 @@ const Timeline = () => {
                     <div className="relative group">
                       <div className="absolute inset-0 bg-gradient-to-br from-gold/20 to-blush/30 rounded-2xl transform rotate-3 group-hover:rotate-1 transition-transform duration-300"></div>
                       <div className="relative overflow-hidden rounded-2xl border border-gold/20 shadow-soft">
-                        <img 
+                      <img 
                           src={item.image}
                           alt={item.title}
-                          className="w-full h-48 sm:h-56 object-cover transform group-hover:scale-105 transition-transform duration-500"
+                          className="w-full h-56 sm:h-64 object-cover object-top transform group-hover:scale-105 transition-transform duration-500"
                         />
                       </div>
                     </div>

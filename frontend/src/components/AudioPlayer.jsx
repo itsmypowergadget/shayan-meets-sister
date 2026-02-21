@@ -5,10 +5,11 @@ import { Volume2, VolumeX } from 'lucide-react';
 const AudioPlayer = () => {
   const [isPlaying, setIsPlaying] = useState(false);
   const [showTooltip, setShowTooltip] = useState(true);
+  const [audioReady, setAudioReady] = useState(false);
   const audioRef = useRef(null);
 
-  // Soft piano lullaby - free royalty-free music
-  const audioSrc = "https://cdn.pixabay.com/download/audio/2022/01/18/audio_d0c6ff1bab.mp3?filename=beautiful-piano-melody-22618.mp3";
+  // Soft piano lullaby - using a reliable source
+  const audioSrc = "https://www.bensound.com/bensound-music/bensound-littleidea.mp3";
 
   useEffect(() => {
     // Hide tooltip after 5 seconds
@@ -16,20 +17,61 @@ const AudioPlayer = () => {
     return () => clearTimeout(timer);
   }, []);
 
-  const togglePlay = () => {
+  useEffect(() => {
     if (audioRef.current) {
-      if (isPlaying) {
-        audioRef.current.pause();
-      } else {
-        audioRef.current.play();
+      audioRef.current.volume = 0.3; // Set a comfortable volume
+      
+      const handleCanPlay = () => setAudioReady(true);
+      const handleError = (e) => {
+        console.log('Audio error:', e);
+        setAudioReady(false);
+      };
+      
+      audioRef.current.addEventListener('canplaythrough', handleCanPlay);
+      audioRef.current.addEventListener('error', handleError);
+      
+      return () => {
+        if (audioRef.current) {
+          audioRef.current.removeEventListener('canplaythrough', handleCanPlay);
+          audioRef.current.removeEventListener('error', handleError);
+        }
+      };
+    }
+  }, []);
+
+  const togglePlay = async () => {
+    if (audioRef.current) {
+      try {
+        if (isPlaying) {
+          audioRef.current.pause();
+          setIsPlaying(false);
+        } else {
+          await audioRef.current.play();
+          setIsPlaying(true);
+        }
+      } catch (error) {
+        console.log('Playback error:', error);
+        // Try to load and play again
+        audioRef.current.load();
+        try {
+          await audioRef.current.play();
+          setIsPlaying(true);
+        } catch (e) {
+          console.log('Retry failed:', e);
+        }
       }
-      setIsPlaying(!isPlaying);
     }
   };
 
   return (
     <>
-      <audio ref={audioRef} src={audioSrc} loop />
+      <audio 
+        ref={audioRef} 
+        src={audioSrc} 
+        loop 
+        preload="auto"
+        crossOrigin="anonymous"
+      />
       
       <motion.div
         initial={{ opacity: 0, scale: 0 }}
