@@ -116,7 +116,7 @@ async def get_wishes():
     return wishes
 
 # Blessings Routes
-@api_router.post("/blessings", response_model=Blessing)
+@api_router.post("/blessings", response_model=Blessing, status_code=201)
 async def create_blessing(input: BlessingCreate):
     blessing_obj = Blessing(**input.model_dump())
     doc = blessing_obj.model_dump()
