@@ -88,7 +88,7 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="font-serif text-4xl sm:text-5xl lg:text-6xl text-text-heading leading-tight mb-6"
         >
-          Our Family is Growing Again
+          Our Family 'S' is Growing Again
           <span className="inline-block ml-2 text-blush">💕</span>
         </motion.h1>
 

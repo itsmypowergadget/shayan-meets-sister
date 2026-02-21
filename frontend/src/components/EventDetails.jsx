@@ -11,13 +11,13 @@ const EventDetails = () => {
     {
       icon: Clock,
       label: "Time",
-      value: "2:00 PM onwards"
+      value: "9:00 AM to 12:00 PM"
     },
     {
       icon: MapPin,
       label: "Venue",
       value: "Mangere Memorial Hall",
-      subtext: "Auckland, New Zealand"
+      subtext: "Domain Road, Māngere Bridge, Auckland 2022"
     },
     {
       icon: Sparkles,

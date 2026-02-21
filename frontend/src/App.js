@@ -5,7 +5,7 @@ import HeroSection from './components/HeroSection';
 import Timeline from './components/Timeline';
 import BigBrother from './components/BigBrother';
 import EventDetails from './components/EventDetails';
-import RSVPForm from './components/RSVPForm';
+// import RSVPForm from './components/RSVPForm'; // Hidden for now
 import WishesWall from './components/WishesWall';
 import GlobalBlessings from './components/GlobalBlessings';
 import FutureVault from './components/FutureVault';
@@ -23,7 +23,7 @@ function App() {
       <Timeline />
       <BigBrother />
       <EventDetails />
-      <RSVPForm />
+      {/* <RSVPForm /> Hidden for now */}
       <WishesWall />
       <GlobalBlessings />
       <FutureVault />
